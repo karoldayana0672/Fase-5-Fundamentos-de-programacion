@@ -1,4 +1,3 @@
-# Auto detect text files and perform LF normalization
 
 def calcular_cantidad_pedir(stock_actual: int, stock_minimo: int) -> int:
     """
